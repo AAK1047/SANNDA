@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sannda Studio | Websites, Apps, Video Editing &amp; Digital Marketing</title>
+  <meta name="description" content="Sannda Studio is a digital studio in Kerala, India. We build websites and apps, edit videos and grow brands with Meta ads, social media management and SEO, all under one roof." />
+  <meta name="keywords" content="web development Kerala,app development Kerala,video editing,digital marketing,Meta ads,SEO,social media management,Sannda Studio" />
+  <meta name="theme-color" content="#050505" />
+  <link rel="canonical" href="https://www.sanndastudio.com/" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Sannda Studio | Websites, Apps, Video Editing &amp; Digital Marketing" />
+  <meta property="og:description" content="Sannda Studio is a digital studio in Kerala, India. We build websites and apps, edit videos and grow brands with Meta ads, social media management and SEO, all under one roof." />
+  <meta property="og:url" content="https://www.sanndastudio.com/" />
+  <meta property="og:site_name" content="Sannda Studio" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:image" content="https://www.sanndastudio.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sannda Studio | Websites, Apps, Video Editing &amp; Digital Marketing" />
+  <meta name="twitter:description" content="Sannda Studio is a digital studio in Kerala, India. We build websites and apps, edit videos and grow brands with Meta ads, social media management and SEO, all under one roof." />
+  <meta name="twitter:image" content="https://www.sanndastudio.com/og-image.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Sannda Studio",
+    "url": "https://www.sanndastudio.com",
+    "description": "Sannda Studio is a digital studio in Kerala, India. We build websites and apps, edit videos and grow brands with Meta ads, social media management and SEO, all under one roof.",
+    "email": "hello@sanndastudio.com",
+    "foundingDate": "2026",
+    "areaServed": "Worldwide",
+    "address": { "@type": "PostalAddress", "addressRegion": "Kerala", "addressCountry": "IN" },
+    "sameAs": ["https://instagram.com/sanndastudio"],
+    "knowsAbout": ["Websites", "Apps", "Video Editing", "Digital Marketing", "Meta & Google ads", "Social media account handling", "SEO", "Lead generation"]
+  }
+  </script>
+</head>
+
+<!--
+  WhatsApp: set your number at the top of script.js and every
+  "Start a project" button will open WhatsApp instead of email.
+-->
+
+<body class="grain min-h-screen font-sans">
+
+  <!-- ═════════ NAVBAR ═════════ -->
+  <header id="navbar" class="fixed inset-x-0 top-0 z-50 transition-all duration-300 border-b border-transparent">
+    <nav class="mx-auto flex h-18 max-w-7xl items-center justify-between px-6 lg:px-10">
+      <a href="#top" aria-label="Sannda Studio home" data-close-menu>
+        <span class="inline-flex items-center gap-2 font-display text-xl font-bold tracking-tight">
+          <span aria-hidden="true" class="size-3.5 rounded-[5px] bg-violet"></span>
+          <span class="text-cloud">sannda</span>
+          <span class="text-violet-soft">STUDIO.</span>
+        </span>
+      </a>
+
+      <ul class="hidden items-center gap-9 md:flex">
+        <li><a href="#services" class="text-sm text-mute transition-colors hover:text-white">Services</a></li>
+        <li><a href="#process" class="text-sm text-mute transition-colors hover:text-white">Process</a></li>
+        <li><a href="#team" class="text-sm text-mute transition-colors hover:text-white">Team</a></li>
+        <li><a href="#work" class="text-sm text-mute transition-colors hover:text-white">Work</a></li>
+        <li><a href="#contact" class="text-sm text-mute transition-colors hover:text-white">Contact</a></li>
+      </ul>
+
+      <a href="mailto:hello@sanndastudio.com?subject=New%20project%20enquiry" data-whatsapp rel="noopener noreferrer"
+         class="hidden rounded-full border border-white/25 px-5 py-2 text-sm font-medium text-white transition-all hover:border-violet hover:bg-violet md:inline-block">
+        Start a project
+      </a>
+
+      <button type="button" id="menu-toggle"
+              class="relative z-50 flex size-10 items-center justify-center md:hidden"
+              aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span data-bar="top" class="absolute h-0.5 w-6 bg-white transition-transform duration-300 -translate-y-1.5"></span>
+        <span data-bar="bottom" class="absolute h-0.5 w-6 bg-white transition-transform duration-300 translate-y-1.5"></span>
+      </button>
+    </nav>
+
+    <div id="mobile-menu"
+         class="fixed inset-x-0 top-18 h-[calc(100dvh-4.5rem)] bg-ink px-6 pt-10 transition-all duration-300 md:hidden invisible opacity-0">
+      <ul class="flex flex-col gap-6">
+        <li><a href="#services" data-close-menu class="font-display text-4xl font-bold text-white">Services</a></li>
+        <li><a href="#process" data-close-menu class="font-display text-4xl font-bold text-white">Process</a></li>
+        <li><a href="#team" data-close-menu class="font-display text-4xl font-bold text-white">Team</a></li>
+        <li><a href="#work" data-close-menu class="font-display text-4xl font-bold text-white">Work</a></li>
+        <li><a href="#contact" data-close-menu class="font-display text-4xl font-bold text-white">Contact</a></li>
+      </ul>
+      <a href="mailto:hello@sanndastudio.com?subject=New%20project%20enquiry" data-whatsapp data-close-menu
+         class="mt-12 inline-block rounded-full bg-violet px-7 py-3.5 font-semibold text-white">
+        Start a project →
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═════════ HERO ═════════ -->
+    <section id="top" class="relative isolate flex min-h-[100svh] items-end overflow-hidden pb-20 pt-32 md:items-center md:pb-24">
+      <!-- Brochure-style orb + rings -->
+      <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10">
+        <div class="animate-float absolute -right-[18vw] -top-[22vw] size-[62vw] max-h-[820px] max-w-[820px] rounded-full bg-violet md:-right-[8vw] md:-top-[14vw] md:size-[46vw]"></div>
+        <div class="absolute -right-[30vw] -top-[34vw] size-[86vw] max-h-[1100px] max-w-[1100px] rounded-full border border-violet/25 md:-right-[16vw] md:-top-[24vw] md:size-[64vw]"></div>
+        <div class="animate-spin-slow absolute -right-[30vw] -top-[34vw] size-[86vw] max-h-[1100px] max-w-[1100px] md:-right-[16vw] md:-top-[24vw] md:size-[64vw]">
+          <span class="absolute left-[14%] top-[86%] size-2 rounded-full bg-violet-light shadow-[0_0_16px_4px_rgba(167,139,250,0.6)]"></span>
+        </div>
+        <div class="absolute -bottom-[30vw] -left-[20vw] size-[50vw] rounded-full border border-violet/20 md:-bottom-[18vw] md:-left-[10vw] md:size-[30vw]"></div>
+        <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-ink to-transparent"></div>
+      </div>
+
+      <div class="mx-auto w-full max-w-7xl px-6 lg:px-10">
+        <p class="reveal is-visible text-xs font-semibold uppercase tracking-[0.3em] text-violet-light">
+          Digital Studio · Kerala, India · Est. 2026
+        </p>
+
+        <h1 class="mt-6 font-display text-[19vw] font-bold leading-[0.9] tracking-tight text-white sm:text-8xl md:text-[9rem] lg:text-[11rem]">
+          <span class="block">Build.</span>
+          <span class="block">Edit.</span>
+          <span class="block text-violet-soft">Grow.</span>
+        </h1>
+
+        <div class="mt-10 flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
+          <div class="max-w-xl">
+            <p class="text-lg leading-relaxed text-mute md:text-xl">
+              Turning ideas into visual experiences. Websites, apps, videos and brand growth,
+              <span class="text-white">all under one roof.</span>
+            </p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="mailto:hello@sanndastudio.com?subject=New%20project%20enquiry" data-whatsapp
+                 class="group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-300 bg-violet text-white hover:bg-violet-soft shadow-[0_0_40px_-8px_rgba(124,58,237,0.7)]">
+                Start a project
+                <span aria-hidden="true" class="transition-transform duration-300 group-hover:translate-x-1">→</span>
+              </a>
+              <a href="#services"
+                 class="group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-300 border border-white/25 text-white hover:border-white hover:bg-white/5">
+                What we do
+                <span aria-hidden="true" class="transition-transform duration-300 group-hover:translate-x-1">→</span>
+              </a>
+            </div>
+          </div>
+
+          <ul class="flex flex-wrap gap-2.5 md:max-w-md md:justify-end">
+            <li><a href="#services" class="inline-block rounded-full border border-white/30 px-5 py-2 text-sm text-white transition-colors hover:border-violet hover:bg-violet">Websites</a></li>
+            <li><a href="#services" class="inline-block rounded-full border border-white/30 px-5 py-2 text-sm text-white transition-colors hover:border-violet hover:bg-violet">Apps</a></li>
+            <li><a href="#services" class="inline-block rounded-full border border-white/30 px-5 py-2 text-sm text-white transition-colors hover:border-violet hover:bg-violet">Video Editing</a></li>
+            <li><a href="#services" class="inline-block rounded-full border border-white/30 px-5 py-2 text-sm text-white transition-colors hover:border-violet hover:bg-violet">Digital Marketing</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════ MARQUEE ═════════ -->
+    <div aria-hidden="true" class="relative overflow-hidden border-y border-line bg-surface/50 py-6 [mask-image:linear-gradient(90deg,transparent,#000_10%,#000_90%,transparent)]">
+      <div id="marquee" class="animate-marquee flex w-max gap-10">
+        <!-- Words are listed once here; script.js duplicates them for the seamless loop -->
+        <span class="flex items-center gap-10 font-display text-2xl font-semibold text-white/80 md:text-3xl">Websites<span class="size-2.5 rounded-[3px] bg-violet"></span></span>
+        <span class="flex items-center gap-10 font-display text-2xl font-semibold text-white/80 md:text-3xl">Mobile Apps<span class="size-2.5 rounded-[3px] bg-violet"></span></span>
+        <span class="flex items-center gap-10 font-display text-2xl font-semibold text-white/80 md:text-3xl">Reels &amp; Shorts<span class="size-2.5 rounded-[3px] bg-violet"></span></span>
+        <span class="flex items-center gap-10 font-display text-2xl font-semibold text-white/80 md:text-3xl">Brand Films<span class="size-2.5 rounded-[3px] bg-violet"></span></span>
+        <span class="flex items-center gap-10 font-display text-2xl font-semibold text-white/80 md:text-3xl">Meta Ads<span class="size-2.5 rounded-[3px] bg-violet"></span></span>
+        <span class="flex items-center gap-10 font-display text-2xl font-semibold text-white/80 md:text-3xl">SEO<span class="size-2.5 rounded-[3px] bg-violet"></span></span>
+        <span class="flex items-center gap-10 font-display text-2xl font-semibold text-white/80 md:text-3xl">Social Media<span class="size-2.5 rounded-[3px] bg-violet"></span></span>
+        <span class="flex items-center gap-10 font-display text-2xl font-semibold text-white/80 md:text-3xl">UI / UX<span class="size-2.5 rounded-[3px] bg-violet"></span></span>
+        <span class="flex items-center gap-10 font-display text-2xl font-semibold text-white/80 md:text-3xl">E-commerce<span class="size-2.5 rounded-[3px] bg-violet"></span></span>
+        <span class="flex items-center gap-10 font-display text-2xl font-semibold text-white/80 md:text-3xl">Motion Graphics<span class="size-2.5 rounded-[3px] bg-violet"></span></span>
+      </div>
+    </div>
+
+    <!-- ═════════ SERVICES ═════════ -->
+    <section id="services" class="mx-auto max-w-7xl px-6 py-28 lg:px-10 lg:py-36">
+      <div class="reveal flex flex-col justify-between gap-6 md:flex-row md:items-end" style="--delay:0ms">
+        <div>
+          <p class="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-violet-light">What we do</p>
+          <h2 class="max-w-2xl font-display text-4xl font-bold leading-tight text-white md:text-6xl">
+            Everything your brand needs online
+          </h2>
+        </div>
+        <p class="max-w-sm text-mute">
+          From the first line of code to the last frame of video to the ad that
+          brings customers in, one team handles all of it.
+        </p>
+      </div>
+
+      <div class="mt-16 grid gap-5 md:grid-cols-2">
+
+        <!-- 01 Websites -->
+        <div class="reveal" style="--delay:0ms">
+          <article class="card-top group relative h-full overflow-hidden rounded-3xl border border-line bg-surface p-8 transition-all duration-500 hover:-translate-y-1 hover:border-violet/50 md:p-10">
+            <div aria-hidden="true" class="absolute -right-24 -top-24 size-56 rounded-full bg-violet opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-25"></div>
+            <div class="flex items-start justify-between">
+              <span class="text-sm font-semibold text-violet-light">01</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24" class="size-9 fill-none stroke-violet-soft transition-transform duration-500 group-hover:scale-110" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 5h18v14H3zM3 9h18M7 7h.01M10 7h.01" />
+              </svg>
+            </div>
+            <h3 class="mt-6 font-display text-3xl font-bold text-white">Websites</h3>
+            <p class="mt-3 text-mute">Fast, SEO-ready sites that look sharp on every screen.</p>
+            <ul class="mt-8 grid gap-3 border-t border-line pt-6 sm:grid-cols-2">
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>Business websites</li>
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>E-commerce stores</li>
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>Landing pages &amp; portfolios</li>
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>Full-stack web apps &amp; dashboards</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- 02 Apps -->
+        <div class="reveal" style="--delay:90ms">
+          <article class="card-top group relative h-full overflow-hidden rounded-3xl border border-line bg-surface p-8 transition-all duration-500 hover:-translate-y-1 hover:border-violet/50 md:p-10">
+            <div aria-hidden="true" class="absolute -right-24 -top-24 size-56 rounded-full bg-violet opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-25"></div>
+            <div class="flex items-start justify-between">
+              <span class="text-sm font-semibold text-violet-light">02</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24" class="size-9 fill-none stroke-violet-soft transition-transform duration-500 group-hover:scale-110" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM11 18h2" />
+              </svg>
+            </div>
+            <h3 class="mt-6 font-display text-3xl font-bold text-white">Apps</h3>
+            <p class="mt-3 text-mute">Smooth iOS and Android apps built for real users.</p>
+            <ul class="mt-8 grid gap-3 border-t border-line pt-6 sm:grid-cols-2">
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>Cross-platform builds</li>
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>Booking &amp; delivery systems</li>
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>UI / UX design</li>
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>APIs &amp; backends</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- 03 Video Editing -->
+        <div class="reveal" style="--delay:180ms">
+          <article class="card-top group relative h-full overflow-hidden rounded-3xl border border-line bg-surface p-8 transition-all duration-500 hover:-translate-y-1 hover:border-violet/50 md:p-10">
+            <div aria-hidden="true" class="absolute -right-24 -top-24 size-56 rounded-full bg-violet opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-25"></div>
+            <div class="flex items-start justify-between">
+              <span class="text-sm font-semibold text-violet-light">03</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24" class="size-9 fill-none stroke-violet-soft transition-transform duration-500 group-hover:scale-110" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 6h13v12H3zM16 10l5-3v10l-5-3" />
+              </svg>
+            </div>
+            <h3 class="mt-6 font-display text-3xl font-bold text-white">Video Editing</h3>
+            <p class="mt-3 text-mute">Retention-first edits that tell your story.</p>
+            <ul class="mt-8 grid gap-3 border-t border-line pt-6 sm:grid-cols-2">
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>Reels &amp; YouTube Shorts</li>
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>Long-form &amp; brand films</li>
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>Motion graphics</li>
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>Color grading</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- 04 Digital Marketing -->
+        <div class="reveal" style="--delay:270ms">
+          <article class="card-top group relative h-full overflow-hidden rounded-3xl border border-line bg-surface p-8 transition-all duration-500 hover:-translate-y-1 hover:border-violet/50 md:p-10">
+            <div aria-hidden="true" class="absolute -right-24 -top-24 size-56 rounded-full bg-violet opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-25"></div>
+            <div class="flex items-start justify-between">
+              <span class="text-sm font-semibold text-violet-light">04</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24" class="size-9 fill-none stroke-violet-soft transition-transform duration-500 group-hover:scale-110" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 17l6-6 4 4 8-8M15 7h6v6" />
+              </svg>
+            </div>
+            <h3 class="mt-6 font-display text-3xl font-bold text-white">Digital Marketing</h3>
+            <p class="mt-3 text-mute">Targeted campaigns that scale your reach.</p>
+            <ul class="mt-8 grid gap-3 border-t border-line pt-6 sm:grid-cols-2">
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>Meta &amp; Google ads</li>
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>Social media account handling</li>
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>SEO</li>
+              <li class="flex items-center gap-3 text-sm text-cloud"><span aria-hidden="true" class="size-1.5 rounded-full bg-violet-soft"></span>Lead generation</li>
+            </ul>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═════════ PROCESS ═════════ -->
+    <section id="process" class="relative border-y border-line bg-surface/40">
+      <div class="mx-auto max-w-7xl px-6 py-28 lg:px-10 lg:py-36">
+        <div class="reveal" style="--delay:0ms">
+          <p class="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-violet-light">How we work</p>
+          <h2 class="font-display text-4xl font-bold leading-tight text-white md:text-6xl">
+            Discover <span class="text-violet-soft">→</span> Build &amp; Edit
+            <span class="text-violet-soft">→</span> Launch &amp; Boost
+          </h2>
+        </div>
+
+        <div class="relative mt-16">
+          <div aria-hidden="true" class="absolute left-0 right-0 top-6 hidden h-px bg-gradient-to-r from-violet via-violet/40 to-transparent md:block"></div>
+          <ol class="relative grid gap-10 md:grid-cols-3 md:gap-8">
+            <li class="reveal relative" style="--delay:0ms">
+              <span class="relative z-10 flex size-12 items-center justify-center rounded-full border border-violet bg-ink font-display text-sm font-bold text-white shadow-[0_0_24px_-4px_rgba(124,58,237,0.8)]">01</span>
+              <h3 class="mt-6 font-display text-2xl font-bold text-white">Discover</h3>
+              <p class="mt-3 max-w-sm leading-relaxed text-mute">We learn your business, your audience and your goals, then map out exactly what to build.</p>
+            </li>
+            <li class="reveal relative" style="--delay:120ms">
+              <span class="relative z-10 flex size-12 items-center justify-center rounded-full border border-violet bg-ink font-display text-sm font-bold text-white shadow-[0_0_24px_-4px_rgba(124,58,237,0.8)]">02</span>
+              <h3 class="mt-6 font-display text-2xl font-bold text-white">Build &amp; Edit</h3>
+              <p class="mt-3 max-w-sm leading-relaxed text-mute">Developers, editors and designers work side by side, sharing progress with you at every stage.</p>
+            </li>
+            <li class="reveal relative" style="--delay:240ms">
+              <span class="relative z-10 flex size-12 items-center justify-center rounded-full border border-violet bg-ink font-display text-sm font-bold text-white shadow-[0_0_24px_-4px_rgba(124,58,237,0.8)]">03</span>
+              <h3 class="mt-6 font-display text-2xl font-bold text-white">Launch &amp; Boost</h3>
+              <p class="mt-3 max-w-sm leading-relaxed text-mute">We ship, then keep the momentum going with ads, content and SEO that bring in real customers.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════ WHY SANNDA ═════════ -->
+    <section class="mx-auto max-w-7xl px-6 py-28 lg:px-10 lg:py-36">
+      <div class="grid gap-14 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
+        <div class="reveal" style="--delay:0ms">
+          <p class="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-violet-light">Why work with Sannda</p>
+          <h2 class="font-display text-4xl font-bold leading-tight text-white md:text-6xl">
+            One team.<br />
+            <span class="text-violet-soft">Zero juggling.</span>
+          </h2>
+          <p class="mt-6 max-w-md text-mute">
+            Most brands hire a developer, an editor and an ad agency separately,
+            then spend their time keeping them in sync. With us, they already are.
+          </p>
+        </div>
+
+        <div class="grid gap-px overflow-hidden rounded-3xl border border-line bg-line">
+          <div class="reveal flex flex-col gap-2 bg-ink p-8 transition-colors hover:bg-surface md:flex-row md:items-center md:gap-10 md:p-10" style="--delay:0ms">
+            <h3 class="font-display text-2xl font-bold text-white md:w-56 md:shrink-0">One roof.</h3>
+            <p class="text-mute">Developers, editors and growth specialists working together on your brand.</p>
+          </div>
+          <div class="reveal flex flex-col gap-2 bg-ink p-8 transition-colors hover:bg-surface md:flex-row md:items-center md:gap-10 md:p-10" style="--delay:100ms">
+            <h3 class="font-display text-2xl font-bold text-white md:w-56 md:shrink-0">Six specialists.</h3>
+            <p class="text-mute">One collective, so you never have to juggle agencies.</p>
+          </div>
+          <div class="reveal flex flex-col gap-2 bg-ink p-8 transition-colors hover:bg-surface md:flex-row md:items-center md:gap-10 md:p-10" style="--delay:200ms">
+            <h3 class="font-display text-2xl font-bold text-white md:w-56 md:shrink-0">Global reach.</h3>
+            <p class="text-mute">Based in Kerala and serving brands worldwide.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════ TEAM ═════════ -->
+    <section id="team" class="relative overflow-hidden border-y border-line bg-surface/40">
+      <div class="mx-auto max-w-7xl px-6 py-28 lg:px-10 lg:py-36">
+        <div class="reveal text-center" style="--delay:0ms">
+          <p class="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-violet-light">The team</p>
+          <h2 class="font-display text-4xl font-bold leading-tight text-white md:text-6xl">
+            Six people. <span class="text-violet-soft">One name.</span>
+          </h2>
+          <p class="mx-auto mt-5 max-w-xl text-mute">
+            Sannda isn’t just a name. It’s us: every letter is the first
+            initial of one of the six founders.
+          </p>
+        </div>
+
+        <!-- Big letters spelling the name -->
+        <div class="reveal mt-14 flex justify-center gap-1 font-display text-[18vw] font-bold leading-none tracking-tight md:text-[10rem]" style="--delay:100ms">
+          <span aria-hidden="true" class="text-cloud transition-colors duration-300 hover:text-violet-soft">s</span>
+          <span aria-hidden="true" class="text-cloud transition-colors duration-300 hover:text-violet-soft">a</span>
+          <span aria-hidden="true" class="text-cloud transition-colors duration-300 hover:text-violet-soft">n</span>
+          <span aria-hidden="true" class="text-cloud transition-colors duration-300 hover:text-violet-soft">n</span>
+          <span aria-hidden="true" class="text-cloud transition-colors duration-300 hover:text-violet-soft">d</span>
+          <span aria-hidden="true" class="text-cloud transition-colors duration-300 hover:text-violet-soft">a</span>
+          <span class="sr-only">sannda</span>
+        </div>
+
+        <!--
+          The six founders. Replace the names and roles.
+          To add a photo: put it in a "team" folder and replace the big-letter
+          <span> inside the photo box with:
+          <img src="team/name.jpg" alt="Name" class="size-full object-cover grayscale transition duration-500 group-hover:grayscale-0" />
+        -->
+        <ul class="mt-14 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-6">
+
+          <li class="reveal" style="--delay:0ms">
+            <article class="card-top group h-full rounded-3xl border border-line bg-ink p-5 text-center transition-all duration-500 hover:-translate-y-1.5 hover:border-violet/60">
+              <div class="relative mx-auto aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-violet/30 via-surface-2 to-surface">
+                <span class="absolute inset-0 flex items-center justify-center font-display text-7xl font-bold text-white/90 transition-transform duration-500 group-hover:scale-110">S</span>
+                <span class="absolute left-3 top-3 flex size-7 items-center justify-center rounded-lg bg-violet font-display text-sm font-bold text-white">S</span>
+              </div>
+              <h3 class="mt-4 font-display text-lg font-bold text-white">S— Founder</h3>
+              <p class="mt-1 text-xs text-mute">Full-stack Developer</p>
+            </article>
+          </li>
+
+          <li class="reveal" style="--delay:80ms">
+            <article class="card-top group h-full rounded-3xl border border-line bg-ink p-5 text-center transition-all duration-500 hover:-translate-y-1.5 hover:border-violet/60">
+              <div class="relative mx-auto aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-violet/30 via-surface-2 to-surface">
+                <span class="absolute inset-0 flex items-center justify-center font-display text-7xl font-bold text-white/90 transition-transform duration-500 group-hover:scale-110">A</span>
+                <span class="absolute left-3 top-3 flex size-7 items-center justify-center rounded-lg bg-violet font-display text-sm font-bold text-white">A</span>
+              </div>
+              <h3 class="mt-4 font-display text-lg font-bold text-white">A— Founder</h3>
+              <p class="mt-1 text-xs text-mute">App Developer</p>
+            </article>
+          </li>
+
+          <li class="reveal" style="--delay:160ms">
+            <article class="card-top group h-full rounded-3xl border border-line bg-ink p-5 text-center transition-all duration-500 hover:-translate-y-1.5 hover:border-violet/60">
+              <div class="relative mx-auto aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-violet/30 via-surface-2 to-surface">
+                <span class="absolute inset-0 flex items-center justify-center font-display text-7xl font-bold text-white/90 transition-transform duration-500 group-hover:scale-110">N</span>
+                <span class="absolute left-3 top-3 flex size-7 items-center justify-center rounded-lg bg-violet font-display text-sm font-bold text-white">N</span>
+              </div>
+              <h3 class="mt-4 font-display text-lg font-bold text-white">N— Founder</h3>
+              <p class="mt-1 text-xs text-mute">Video Editor</p>
+            </article>
+          </li>
+
+          <li class="reveal" style="--delay:240ms">
+            <article class="card-top group h-full rounded-3xl border border-line bg-ink p-5 text-center transition-all duration-500 hover:-translate-y-1.5 hover:border-violet/60">
+              <div class="relative mx-auto aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-violet/30 via-surface-2 to-surface">
+                <span class="absolute inset-0 flex items-center justify-center font-display text-7xl font-bold text-white/90 transition-transform duration-500 group-hover:scale-110">N</span>
+                <span class="absolute left-3 top-3 flex size-7 items-center justify-center rounded-lg bg-violet font-display text-sm font-bold text-white">N</span>
+              </div>
+              <h3 class="mt-4 font-display text-lg font-bold text-white">N— Founder</h3>
+              <p class="mt-1 text-xs text-mute">Motion &amp; Design</p>
+            </article>
+          </li>
+
+          <li class="reveal" style="--delay:320ms">
+            <article class="card-top group h-full rounded-3xl border border-line bg-ink p-5 text-center transition-all duration-500 hover:-translate-y-1.5 hover:border-violet/60">
+              <div class="relative mx-auto aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-violet/30 via-surface-2 to-surface">
+                <span class="absolute inset-0 flex items-center justify-center font-display text-7xl font-bold text-white/90 transition-transform duration-500 group-hover:scale-110">D</span>
+                <span class="absolute left-3 top-3 flex size-7 items-center justify-center rounded-lg bg-violet font-display text-sm font-bold text-white">D</span>
+              </div>
+              <h3 class="mt-4 font-display text-lg font-bold text-white">D— Founder</h3>
+              <p class="mt-1 text-xs text-mute">Digital Marketing</p>
+            </article>
+          </li>
+
+          <li class="reveal" style="--delay:400ms">
+            <article class="card-top group h-full rounded-3xl border border-line bg-ink p-5 text-center transition-all duration-500 hover:-translate-y-1.5 hover:border-violet/60">
+              <div class="relative mx-auto aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-violet/30 via-surface-2 to-surface">
+                <span class="absolute inset-0 flex items-center justify-center font-display text-7xl font-bold text-white/90 transition-transform duration-500 group-hover:scale-110">A</span>
+                <span class="absolute left-3 top-3 flex size-7 items-center justify-center rounded-lg bg-violet font-display text-sm font-bold text-white">A</span>
+              </div>
+              <h3 class="mt-4 font-display text-lg font-bold text-white">A— Founder</h3>
+              <p class="mt-1 text-xs text-mute">SEO &amp; Social Media</p>
+            </article>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═════════ WORK ═════════ -->
+    <section id="work" class="mx-auto max-w-7xl px-6 py-28 lg:px-10 lg:py-36">
+      <div class="reveal flex flex-col justify-between gap-6 md:flex-row md:items-end" style="--delay:0ms">
+        <div>
+          <p class="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-violet-light">Selected work</p>
+          <h2 class="font-display text-4xl font-bold leading-tight text-white md:text-6xl">
+            Case studies <span class="text-violet-soft">coming soon.</span>
+          </h2>
+        </div>
+        <p class="max-w-sm text-mute">
+          We’re just getting started, and your project could be the first one
+          featured here.
+        </p>
+      </div>
+
+      <div class="mt-16 grid gap-5 md:grid-cols-3">
+        <div class="reveal" style="--delay:0ms">
+          <a href="#contact" class="group relative flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-3xl border border-line bg-surface p-7 transition-all duration-500 hover:border-violet/60">
+            <div aria-hidden="true" class="absolute -right-16 -top-16 size-64 rounded-full border border-violet/30 transition-transform duration-700 group-hover:scale-125"></div>
+            <div aria-hidden="true" class="absolute -right-6 -top-6 size-36 rounded-full bg-violet/80 transition-transform duration-700 group-hover:scale-110"></div>
+            <span class="mb-3 w-fit rounded-full border border-white/25 px-3 py-1 text-xs text-white">Website</span>
+            <h3 class="font-display text-2xl font-bold text-white">Your project here</h3>
+            <span class="mt-2 text-sm text-violet-light transition-transform group-hover:translate-x-1">Let’s talk →</span>
+          </a>
+        </div>
+        <div class="reveal" style="--delay:100ms">
+          <a href="#contact" class="group relative flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-3xl border border-line bg-surface p-7 transition-all duration-500 hover:border-violet/60">
+            <div aria-hidden="true" class="absolute -right-16 -top-16 size-64 rounded-full border border-violet/30 transition-transform duration-700 group-hover:scale-125"></div>
+            <div aria-hidden="true" class="absolute -right-6 -top-6 size-36 rounded-full bg-violet/80 transition-transform duration-700 group-hover:scale-110"></div>
+            <span class="mb-3 w-fit rounded-full border border-white/25 px-3 py-1 text-xs text-white">Brand film</span>
+            <h3 class="font-display text-2xl font-bold text-white">Your project here</h3>
+            <span class="mt-2 text-sm text-violet-light transition-transform group-hover:translate-x-1">Let’s talk →</span>
+          </a>
+        </div>
+        <div class="reveal" style="--delay:200ms">
+          <a href="#contact" class="group relative flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-3xl border border-line bg-surface p-7 transition-all duration-500 hover:border-violet/60">
+            <div aria-hidden="true" class="absolute -right-16 -top-16 size-64 rounded-full border border-violet/30 transition-transform duration-700 group-hover:scale-125"></div>
+            <div aria-hidden="true" class="absolute -right-6 -top-6 size-36 rounded-full bg-violet/80 transition-transform duration-700 group-hover:scale-110"></div>
+            <span class="mb-3 w-fit rounded-full border border-white/25 px-3 py-1 text-xs text-white">Meta ads</span>
+            <h3 class="font-display text-2xl font-bold text-white">Your project here</h3>
+            <span class="mt-2 text-sm text-violet-light transition-transform group-hover:translate-x-1">Let’s talk →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═════════ CTA ═════════ -->
+    <section id="contact" class="px-4 pb-6 md:px-6">
+      <div class="reveal" style="--delay:0ms">
+        <div class="relative isolate overflow-hidden rounded-[2rem] bg-violet px-6 py-20 md:px-16 md:py-28">
+          <div aria-hidden="true" class="absolute -right-32 -top-32 -z-10 size-96 rounded-full border border-white/25"></div>
+          <div aria-hidden="true" class="absolute -bottom-40 -left-20 -z-10 size-[28rem] rounded-full bg-white/10"></div>
+
+          <div class="flex flex-col gap-12 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.3em] text-white/70">Got a project?</p>
+              <h2 class="mt-4 max-w-3xl font-display text-5xl font-bold leading-[1.02] text-white md:text-7xl">
+                Let’s build something great.
+              </h2>
+              <p class="mt-5 text-lg text-white/80">
+                Talk to our team about your next project. We usually reply within a day.
+              </p>
+              <div class="mt-10 flex flex-wrap gap-3">
+                <a href="mailto:hello@sanndastudio.com?subject=New%20project%20enquiry" data-whatsapp data-whatsapp-label="Chat on WhatsApp"
+                   class="group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-300 bg-white text-ink hover:bg-cloud">
+                  <span data-label>Start a project</span>
+                  <span aria-hidden="true" class="transition-transform duration-300 group-hover:translate-x-1">→</span>
+                </a>
+                <a href="mailto:hello@sanndastudio.com?subject=New%20project%20enquiry"
+                   class="group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-300 border border-white/25 text-white hover:border-white hover:bg-white/5 border-white/50">
+                  Email us
+                  <span aria-hidden="true" class="transition-transform duration-300 group-hover:translate-x-1">→</span>
+                </a>
+              </div>
+            </div>
+
+            <ul class="space-y-2 text-right font-semibold text-white max-lg:text-left">
+              <li><a href="mailto:hello@sanndastudio.com?subject=New%20project%20enquiry" class="hover:underline">hello@sanndastudio.com</a></li>
+              <li><a href="https://www.sanndastudio.com" class="hover:underline">www.sanndastudio.com</a></li>
+              <li><a href="https://instagram.com/sanndastudio" target="_blank" rel="noopener noreferrer" class="hover:underline">@sanndastudio</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═════════ FOOTER ═════════ -->
+  <footer class="mx-auto max-w-7xl px-6 pb-10 pt-20 lg:px-10">
+    <div class="grid gap-12 md:grid-cols-[1.5fr_1fr_1fr]">
+      <div>
+        <span class="inline-flex items-center gap-2 font-display text-xl font-bold tracking-tight text-2xl">
+          <span aria-hidden="true" class="size-3.5 rounded-[5px] bg-violet"></span>
+          <span class="text-cloud">sannda</span>
+          <span class="text-violet-soft">STUDIO.</span>
+        </span>
+        <p class="mt-4 max-w-xs text-sm text-mute">Turning ideas into visual experiences.</p>
+        <p class="mt-6 text-xs uppercase tracking-[0.25em] text-white/60">Kerala, India · Est. 2026</p>
+      </div>
+      <div>
+        <h3 class="text-xs font-semibold uppercase tracking-[0.25em] text-violet-light">Services</h3>
+        <ul class="mt-5 space-y-3 text-sm text-mute">
+          <li><a href="#services" class="hover:text-white">Websites</a></li>
+          <li><a href="#services" class="hover:text-white">Apps</a></li>
+          <li><a href="#services" class="hover:text-white">Video Editing</a></li>
+          <li><a href="#services" class="hover:text-white">Digital Marketing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-xs font-semibold uppercase tracking-[0.25em] text-violet-light">Contact</h3>
+        <ul class="mt-5 space-y-3 text-sm text-mute">
+          <li><a href="mailto:hello@sanndastudio.com?subject=New%20project%20enquiry" class="hover:text-white">hello@sanndastudio.com</a></li>
+          <li><a href="https://instagram.com/sanndastudio" target="_blank" rel="noopener noreferrer" class="hover:text-white">Instagram @sanndastudio</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div aria-hidden="true" class="mt-20 select-none text-center font-display text-[22vw] font-bold leading-[0.8] tracking-tighter text-white/[0.04] lg:text-[16rem]">
+      sannda
+    </div>
+
+    <div class="mt-6 flex flex-col justify-between gap-3 border-t border-line pt-6 text-xs text-mute sm:flex-row">
+      <p>© <span id="year">2026</span> Sannda Studio. All rights reserved.</p>
+      <p>Build. Edit. Grow.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
